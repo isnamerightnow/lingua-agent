@@ -1,0 +1,7 @@
+ctranslate2==4.9.5
+sentencepiece==0.2.3
+openpyxl==3.1.5
+python-docx==1.2.0
+pymupdf==1.26.7
+
+opencc-python-reimplemented==0.1.7
